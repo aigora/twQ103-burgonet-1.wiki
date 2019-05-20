@@ -1,4 +1,4 @@
-![](https://github.com/aigora/twQ103-burgonet-1/wiki/SMARTFRIDGE-S1-NEVERA-INTELIGENTE/img/logo.png)
+
 #  SMARTFRIDGE S1
 
 ### ¿QUÉ ES SMARTFRIDGE?
