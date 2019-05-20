@@ -16,6 +16,10 @@ Además, SmartFridge es la nevera menos contaminante y que menos energía consum
 
 Nueve de cada diez usuarios que han probado SmartFridge han quedado más que satisfechos con nuestro producto. Parece que habla por sí sólo.
 ***
+### DIAGRAMA DE FLUJO DE LOS PROCESOS REALIZADOS POR EL PROGRAMA
+
+[Insertar aquí imagen del diagrama de flujo]
+***
 ### MENÚ DE INTRODUCCIÓN
 Bien, comencemos a ver por partes qué realiza el programa detrás del exitoso SmartFridge:
 [Captura de pantalla del texto introductorio]
