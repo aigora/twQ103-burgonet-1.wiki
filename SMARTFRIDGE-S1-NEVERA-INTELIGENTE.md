@@ -25,15 +25,18 @@ Mediante dos funciones llamadas inicio y título se imprime por pantalla inicial
 ### INSERTAR UN PRODUCTO EN SMARTFRIDGE S1
 Pasemos ahora a la primera opción del menú, insertar un producto:
 
+Escogemos el case 1. Después, el programa abre un fichero llamado "milista.txt" y, mediante un write, podemos escribir en él. 
 [Insertar aquí capturas de pantalla]
 ***
 ### VER EL CONTENIDO DE SMARTFRIDGE S1
-Veamos cuál es el código para la segunda opción del menú: consultar listado
+Veamos cuál es el código para la segunda opción del menú, consultar listado:
 
+Escogemos el case 2.Escogemos el case 1. Después, el programa abre un fichero llamado "milista.txt" y, mediante un read, podemos leer lo que haya escrito en él. 
 [Insertar aquí capturas de pantalla]
 ***
 ###  GUARDAR LOS DATOS Y SALIR DE SMARTFRIDGE S1
-Finalmente, observemos el código necesario para la tercera opción del menú: guardar y salir
+Finalmente, observemos el código necesario para la tercera opción del menú, guardar y salir:
+Escogemos el case 3.
 
 [Insertar aquí capturas de pantalla]
 ***
