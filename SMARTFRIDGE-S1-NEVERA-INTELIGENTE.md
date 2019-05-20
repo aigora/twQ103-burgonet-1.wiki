@@ -1,4 +1,4 @@
-
+![](https://github.com/aigora/twQ103-burgonet-1/wiki/SMARTFRIDGE-S1-NEVERA-INTELIGENTE/img/logo.png)
 #  SMARTFRIDGE S1
 
 ### ¿QUÉ ES SMARTFRIDGE?
@@ -17,10 +17,16 @@ Además, SmartFridge es la nevera menos contaminante y que menos energía consum
 Nueve de cada diez usuarios que han probado SmartFridge han quedado más que satisfechos con nuestro producto. Parece que habla por sí sólo.
 ***
 ### MENÚ DE INTRODUCCIÓN
+Bien, comencemos a ver por partes qué realiza el programa detrás del exitoso SmartFridge:
+
+
 ***
 ### INSERTAR UN PRODUCTO EN SMARTFRIDGE S1
+
 ***
 ### VER EL CONTENIDO DE SMARTFRIDGE S1
+
 ***
 ###  GUARDAR LOS DATOS Y SALIR DE SMARTFRIDGE S1
+
 ***
