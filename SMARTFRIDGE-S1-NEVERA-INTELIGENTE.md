@@ -19,14 +19,20 @@ Nueve de cada diez usuarios que han probado SmartFridge han quedado más que sat
 ### MENÚ DE INTRODUCCIÓN
 Bien, comencemos a ver por partes qué realiza el programa detrás del exitoso SmartFridge:
 
-
+[Insertar aquí capturas de pantalla]
 ***
 ### INSERTAR UN PRODUCTO EN SMARTFRIDGE S1
+Pasemos ahora a la primera opción del menú, insertar un producto:
 
+[Insertar aquí capturas de pantalla]
 ***
 ### VER EL CONTENIDO DE SMARTFRIDGE S1
+Veamos cuál es el código para la segunda opción del menú: consultar listado
 
+[Insertar aquí capturas de pantalla]
 ***
 ###  GUARDAR LOS DATOS Y SALIR DE SMARTFRIDGE S1
+Finalmente, observemos el código necesario para la tercera opción del menú: guardar y salir
 
+[Insertar aquí capturas de pantalla]
 ***
