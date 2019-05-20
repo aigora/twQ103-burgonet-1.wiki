@@ -18,8 +18,9 @@ Nueve de cada diez usuarios que han probado SmartFridge han quedado más que sat
 ***
 ### MENÚ DE INTRODUCCIÓN
 Bien, comencemos a ver por partes qué realiza el programa detrás del exitoso SmartFridge:
-
-[Insertar aquí capturas de pantalla]
+[Captura de pantalla del texto introductorio]
+Mediante dos funciones llamadas inicio y título se imprime por pantalla inicialmente el texto introductorio del programa. Mediante un system("pause") y un system("cls") pasamos de esa pantalla al menú inicial, donde observamos que hay una serie de opciones que veremos más adelante. El título aparece no sólo en en menú, sino que también aparece en las sucesivas opciones mediante la llamada a la función dentro de los case. Finalmente, como parte visual, el programa aparece escrito en letras blancas y un fondo azul (éste va cambiando de color dependiendo de la opción que escojamos). Esto se realiza mediante system("número para color del fondo y letra para color del texto").
+[Captura de pantalla del menú principal]
 ***
 ### INSERTAR UN PRODUCTO EN SMARTFRIDGE S1
 Pasemos ahora a la primera opción del menú, insertar un producto:
