@@ -1,4 +1,4 @@
-
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/logo.png)
 #  SMARTFRIDGE S1
 
 ### ¿QUÉ ES SMARTFRIDGE?
