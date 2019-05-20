@@ -18,7 +18,7 @@ Nueve de cada diez usuarios que han probado SmartFridge han quedado más que sat
 ***
 ### DIAGRAMA DE FLUJO DE LOS PROCESOS REALIZADOS POR EL PROGRAMA
 
-[Insertar aquí imagen del diagrama de flujo]
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/Untitled%20Diagram-2.png)
 ***
 ### MENÚ DE INTRODUCCIÓN
 Bien, comencemos a ver por partes qué realiza el programa detrás del exitoso SmartFridge:
