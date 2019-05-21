@@ -25,10 +25,13 @@ Bien, comencemos a ver por partes qué realiza el programa detrás del exitoso S
 
 Primeramente, se crea una estructura (con variables de nombre, cantidad, precio y caducidad), seguido de un fichero de texto llamado "milista.txt", en el que se implementa un read para poder leer en dicho fichero todo aquello que escribamos mediante un fscanf a las variables de la estructura.
 
-Después, mediante dos funciones llamadas inicio y título, se imprime por pantalla el texto introductorio del programa. Mediante un system("pause") y un system("cls") pasamos de esa pantalla al menú inicial, donde observamos que hay una serie de opciones que veremos más adelante. El título aparece no sólo en en menú, sino que también aparece en las sucesivas opciones mediante la llamada a la función dentro de los case. 
+Después, mediante dos funciones llamadas inicio y título, se imprime por pantalla el texto introductorio del programa. Mediante un system("pause") y un system("cls") pasamos de esa pantalla al menú inicial, donde observamos que hay una serie de opciones que veremos más adelante. El título aparece no sólo en en menú, sino que también aparece en las sucesivas opciones mediante la llamada a la función dentro de los case.
+ 
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/INICIO.png)
 
 Finalmente, como parte visual, el programa aparece escrito en letras blancas y un fondo azul (éste va cambiando de color dependiendo de la opción que escojamos). Esto se realiza mediante system("número para color del fondo y letra para color del texto").
 
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/T%C3%8DTULO-MEN%C3%9A.png)
 ***
 ### INSERTAR UN PRODUCTO EN SMARTFRIDGE S1
 Pasemos ahora a la primera opción del menú, insertar un producto:
@@ -37,12 +40,14 @@ Escogemos el case 1. Después, el programa abre un fichero llamado "milista.txt"
 
 El usuario introduce los datos requeridos por el programa y, tras hacerlo, te devuelve al menú principal. 
 
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/INGRESAR%20PRODUCTO.png)
 ***
 ### VER EL CONTENIDO DE SMARTFRIDGE S1
 Veamos cuál es el código para la segunda opción del menú, consultar listado:
 
 Escogemos el case 2. Si previamente no se ha introducido ningún producto, el programa te devuelve al menú principal. Si ya se han añadido productos al fichero, entonces, mediante un bucle for(i=0; i<nprod; i++), el programa imprime por pantalla aquellos datos guardados en el fichero y asignados a las variables de la estructura productos mencionada anteriormente.
 
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/CONSULTAR%20LISTADO.png)
 ***
 ###  GUARDAR LOS DATOS Y SALIR DE SMARTFRIDGE S1
 Finalmente, observemos el código necesario para la tercera opción del menú, guardar y salir:
@@ -50,6 +55,8 @@ Finalmente, observemos el código necesario para la tercera opción del menú, g
 Escogemos el case 3. Ahora usamos el fichero que hemos creado anteriormente pero, en vez de usar un read, usaremos un write para poder escribir en él. Abrimos el fichero y en él, mediante otro bucle for(i=0; i<nprod; i++), se imprimen en el fichero los datos que el usuario haya ingresado.
 
 Tras esto, se cierra el fichero y el programa genera un archivo.txt con los datos introducidos por el usuario. Finalmente, el programa se despide con una frase amistosa y se sale del bucle do en el que se encontraban los switch-case.
+
+![](https://github.com/aigora/twQ103-burgonet-1/blob/master/GUARDAR%20Y%20SALIR.png)
 
 Cabe destacar también que en los switch-case existe un case "default", que te devuelve al menú principal del programa por si no has marcado la opción correcta que te ofrecía el menú.
 
