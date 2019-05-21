@@ -10,7 +10,7 @@ No te quedes sin ella.
 ***
 ### ¿POR QUÉ NECESITAS A SMARTFRIDGE S1 EN TU VIDA?
 ¿Por qué necesitas a SmartFridge S1 en tu vida? Buena pregunta. Parece difícil de responder. Al contrario.
-Con su elegante y sofisticado diseño y menú sencillo de usar, SmartFridge se convierte en tu mejor asistente de cocina, pues con él no es necesario que abras la nevera para ver qué hay en él. Entre otras de sus muchas funcionalidades, te recuerda el precio que te has gastado en cada producto, para esas personas cuyos bolsillos andan un poco sueltos...
+Con su elegante y sofisticado diseño y menú sencillo de usar, SmartFridge se convierte en tu mejor asistente de cocina, pues con él no es necesario que abras la nevera para ver qué hay en ella. Entre otras de sus muchas funcionalidades, te recuerda el precio que te has gastado en cada producto, para esas personas cuyos bolsillos andan un poco sueltos...
 
 Además, SmartFridge es la nevera menos contaminante y que menos energía consume del mercado, ganando así el Premio 2019 a la Eficiencia Electrodoméstica otorgado por Siamenses.
 
