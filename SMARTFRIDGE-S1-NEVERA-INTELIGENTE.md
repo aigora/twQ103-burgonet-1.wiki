@@ -44,7 +44,11 @@ Escogemos el case 2. Si previamente no se ha introducido ningún producto, el pr
 ***
 ###  GUARDAR LOS DATOS Y SALIR DE SMARTFRIDGE S1
 Finalmente, observemos el código necesario para la tercera opción del menú, guardar y salir:
-Escogemos el case 3.
 
-[Insertar aquí capturas de pantalla]
+Escogemos el case 3. Ahora usamos el fichero que hemos creado anteriormente pero, en vez de usar un read, usaremos un write para poder escribir en él. Abrimos el fichero y en él, mediante otro bucle for(i=0; i<nprod; i++), se imprimen en el fichero los datos que el usuario haya ingresado.
+
+Tras esto, se cierra el fichero y el programa genera un archivo.txt con los datos introducidos por el usuario. Finalmente, el programa se despide con una frase amistosa y se sale del bucle do en el que se encontraban los switch-case.
+
+Cabe destacar también que en los switch-case existe un case "default", que te devuelve al menú principal del programa por si no has marcado la opción correcta que te ofrecía el menú.
+
 ***
