@@ -31,16 +31,16 @@ Después, mediante dos funciones llamadas inicio y título, se imprime por panta
 ### INSERTAR UN PRODUCTO EN SMARTFRIDGE S1
 Pasemos ahora a la primera opción del menú, insertar un producto:
 
-Escogemos el case 1. Después, el programa abre un fichero llamado "milista.txt" y, mediante un write, podemos escribir en él. 
+Escogemos el case 1. Después, el programa abre un fichero llamado "milista.txt" y, mediante un scanf, vamos asignando el nombre del producto, la cantidad de éste a ingresar, su precio y los días restantes para que caduque a la variable nprod. Este nprod está implementado, a su vez, en la estructura de productos que hemos creado previamente.
 
-[Insertar aquí capturas de pantalla]
+El usuario introduce los datos requeridos por el programa y, tras hacerlo, te devuelve al menú principal. 
+
 ***
 ### VER EL CONTENIDO DE SMARTFRIDGE S1
 Veamos cuál es el código para la segunda opción del menú, consultar listado:
 
-Escogemos el case 2.Escogemos el case 1. Después, el programa abre un fichero llamado "milista.txt" y, mediante un read, podemos leer lo que haya escrito en él. 
+Escogemos el case 2. Si previamente no se ha introducido ningún producto, el programa te devuelve al menú principal. Si ya se han añadido productos al fichero, entonces, mediante un bucle for(i=0; i<nprod; i++), el programa imprime por pantalla aquellos datos guardados en el fichero y asignados a las variables de la estructura productos mencionada anteriormente.
 
-[Insertar aquí capturas de pantalla]
 ***
 ###  GUARDAR LOS DATOS Y SALIR DE SMARTFRIDGE S1
 Finalmente, observemos el código necesario para la tercera opción del menú, guardar y salir:
